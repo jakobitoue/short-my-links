@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App-Symbol hell: grüner Hintergrund, weißes Kettenglied -->
+    <color name="icon_hintergrund">#1E6B52</color>
+    <color name="icon_vordergrund">#FFFFFF</color>
+</resources>

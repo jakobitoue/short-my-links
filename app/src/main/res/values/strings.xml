@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Standard-Sprache Englisch; Deutsch in values-de/strings.xml -->
+<resources>
+    <string name="app_name" translatable="false">Short my Links!</string>
+    <string name="share_direkt">Share short</string>
+    <string name="share_auswahl">Share short …</string>
+    <string name="unterstuetzen">Buy me a coffee ☕</string>
+    <string name="kein_link">No link found</string>
+    <string name="kuerzen_mit">Shorten with …</string>
+    <string name="kuerzen_fehler">Shortening failed (%1$s) – sharing the original link</string>
+    <string name="standard_titel">Default for “Share short”</string>
+    <string name="standard_gesetzt">Default: %1$s</string>
+    <string name="kein_browser">No browser found</string>
+    <!-- Link für den Kaffee-Knopf (z. B. https://ko-fi.com/NAME) – leer = Knopf ausgeblendet -->
+    <string name="unterstuetzen_url" translatable="false">https://ko-fi.com/jakobit</string>
+</resources>

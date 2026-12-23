@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_direkt">Kurz teilen</string>
+    <string name="share_auswahl">Kurz teilen …</string>
+    <string name="unterstuetzen">Spendier mir einen Kaffee ☕</string>
+    <string name="kein_link">Kein Link gefunden</string>
+    <string name="kuerzen_mit">Kürzen mit …</string>
+    <string name="kuerzen_fehler">Kürzen fehlgeschlagen (%1$s) – teile den Original-Link</string>
+    <string name="standard_titel">Standard für „Kurz teilen“</string>
+    <string name="standard_gesetzt">Standard: %1$s</string>
+    <string name="kein_browser">Kein Browser gefunden</string>
+</resources>

@@ -1,0 +1,55 @@
+# Short my Links!
+
+*[English](README.md)*
+
+Android-App, die Links direkt aus dem **Teilen-Menü** kürzt, ohne eine App zu öffnen.
+
+1. In einer beliebigen App (Browser, YouTube, …) einen Link teilen.
+2. Im Teilen-Menü **Kurz teilen** wählen.
+3. Der Link wird gekürzt und das Teilen-Menü geht mit dem kurzen Link wieder auf, bereit für Messenger, Mail, …
+
+**Kurz teilen …** fragt vorher, welcher Dienst genommen wird.
+Steht neben dem Link noch Text, wird nur der Link ersetzt; der übrige Text bleibt.
+
+## Dienste
+
+Ohne Konto und ohne API-Key:
+
+| Dienst | Beispiel |
+|---|---|
+| [is.gd](https://is.gd) (Standard) | `https://is.gd/abc123` |
+| [v.gd](https://v.gd) | `https://v.gd/abc123` |
+| [TinyURL](https://tinyurl.com) | `https://tinyurl.com/abc123` |
+| [da.gd](https://da.gd) | `https://da.gd/abc` |
+
+Antippen des App-Symbols wählt den Standard-Dienst.
+
+## Datenschutz
+
+Die App enthält kein Tracking und keine Werbung und speichert nur den gewählten Standard-Dienst.
+Zum Kürzen geht der Original-Link an den gewählten Dienst; dort gilt dessen Datenschutzerklärung.
+Einzige Berechtigung ist **Internet**, um den Dienst zu erreichen.
+
+## Installieren
+
+APK unter [Releases](../../releases) herunterladen und auf dem Handy öffnen
+(Android fragt, ob aus dieser Quelle installiert werden darf). Ab Android 8.0.
+
+## Bauen
+
+Mit Android Studio oder auf der Kommandozeile:
+
+```sh
+./gradlew assembleDebug
+```
+
+Die APK liegt danach in `app/build/outputs/apk/debug/`. Gradle braucht Java 17–23.
+
+## Unterstützen
+
+Wenn dir die App ein paar Klicks spart: ☕ [Spendier mir einen Kaffee auf Ko-fi](https://ko-fi.com/jakobit)
+oder über den **Sponsor**-Knopf auf GitHub. Danke!
+
+## Lizenz
+
+[GPL-3.0](LICENSE) – © Jakob IT OÜ

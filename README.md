@@ -1,0 +1,55 @@
+# Short my Links!
+
+*[Deutsch](README.de.md)*
+
+An Android app that shortens links right from the **share menu**, without opening an app.
+
+1. Share a link from any app (browser, YouTube, …).
+2. Pick **Share short** in the share menu.
+3. The link is shortened, and the share menu opens again with the short link, ready for your messenger, mail, …
+
+**Share short …** first asks which service to use.
+If the shared text contains more than the link, only the link is replaced; the rest of the text stays.
+
+## Services
+
+No account and no API key needed:
+
+| Service | Example |
+|---|---|
+| [is.gd](https://is.gd) (default) | `https://is.gd/abc123` |
+| [v.gd](https://v.gd) | `https://v.gd/abc123` |
+| [TinyURL](https://tinyurl.com) | `https://tinyurl.com/abc123` |
+| [da.gd](https://da.gd) | `https://da.gd/abc` |
+
+Tap the app icon to choose the default service.
+
+## Privacy
+
+The app has no tracking, no ads and stores nothing but your default service.
+To shorten a link, the original link is sent to the chosen service. Their privacy policy applies.
+The only permission is **Internet**, which is needed to reach the service.
+
+## Install
+
+Download the APK from [Releases](../../releases) and open it on your phone
+(allow installing from this source when Android asks). Requires Android 8.0 or newer.
+
+## Build
+
+Android Studio, or on the command line:
+
+```sh
+./gradlew assembleDebug
+```
+
+The APK ends up in `app/build/outputs/apk/debug/`. Gradle needs Java 17–23.
+
+## Support
+
+If the app saves you some taps: ☕ [Buy me a coffee on Ko-fi](https://ko-fi.com/jakobit)
+or use the **Sponsor** button on GitHub. Thank you!
+
+## License
+
+[GPL-3.0](LICENSE) – © Jakob IT OÜ

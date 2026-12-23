@@ -1,0 +1,13 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+# Signier-Schlüssel und Passwörter nie ins Repository
+*.jks
+*.keystore
+keystore.properties
+# Sonstiges
+.DS_Store
+captures/
