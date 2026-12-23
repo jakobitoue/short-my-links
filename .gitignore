@@ -11,3 +11,7 @@ keystore.properties
 # Sonstiges
 .DS_Store
 captures/
+# Gebaute Apps (kommen als Anhang in GitHub-Releases, nicht ins Repo)
+*.apk
+*.aab
+app/release/
