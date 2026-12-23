@@ -3,4 +3,6 @@
     <!-- App-Symbol dunkel: fast schwarzes Grün, hellgrünes Kettenglied -->
     <color name="icon_hintergrund">#0F2A21</color>
     <color name="icon_vordergrund">#7FD8B0</color>
+    <color name="akzent">#7FD8B0</color>
+    <color name="akzent_text">#0F2A21</color>
 </resources>

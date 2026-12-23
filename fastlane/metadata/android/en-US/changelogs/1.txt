@@ -1,0 +1,2 @@
+- First release: shorten links from the share menu (is.gd, v.gd, TinyURL, da.gd)
+- English and German, light/dark icon

@@ -1,0 +1,2 @@
+- Info screen when opening the app: how it works, default service, privacy
+- Version 0.2.0

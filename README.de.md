@@ -9,6 +9,7 @@ Android-App, die Links direkt aus dem **Teilen-Menü** kürzt, ohne eine App zu 
 3. Der Link wird gekürzt und das Teilen-Menü geht mit dem kurzen Link wieder auf, bereit für Messenger, Mail, …
 
 **Kurz teilen …** fragt vorher, welcher Dienst genommen wird.
+Chrome-basierte Browser (Chrome, Cromite, …) zeigen zuerst ein eigenes, kurzes Teilen-Menü – dort auf **Mehr** tippen, dann kommt das Android-Teilen-Menü.
 Steht neben dem Link noch Text, wird nur der Link ersetzt; der übrige Text bleibt.
 
 ## Dienste
@@ -22,7 +23,7 @@ Ohne Konto und ohne API-Key:
 | [TinyURL](https://tinyurl.com) | `https://tinyurl.com/abc123` |
 | [da.gd](https://da.gd) | `https://da.gd/abc` |
 
-Antippen des App-Symbols wählt den Standard-Dienst.
+Beim Öffnen der App gibt es eine kurze Anleitung und die Wahl des Standard-Dienstes.
 
 ## Datenschutz
 
@@ -32,7 +33,10 @@ Einzige Berechtigung ist **Internet**, um den Dienst zu erreichen.
 
 ## Installieren
 
-APK unter [Releases](../../releases) herunterladen und auf dem Handy öffnen
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22eu.jakobit.shortmylinks%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fjakobitoue%2Fshort-my-links%22%2C%22author%22%3A%22jakobitoue%22%2C%22name%22%3A%22Short%20my%20Links%21%22%7D"><img src=".github/badge_obtainium.png" alt="Über Obtainium installieren" height="48"></a>
+
+Mit [Obtainium](https://github.com/ImranR98/Obtainium) aktualisiert sich die App automatisch aus den GitHub-Releases.
+Oder die APK unter [Releases](../../releases) herunterladen und auf dem Handy öffnen
 (Android fragt, ob aus dieser Quelle installiert werden darf). Ab Android 8.0.
 
 ## Bauen
@@ -49,6 +53,10 @@ Die APK liegt danach in `app/build/outputs/apk/debug/`. Gradle braucht Java 17�
 
 Wenn dir die App ein paar Klicks spart: ☕ [Spendier mir einen Kaffee auf Ko-fi](https://ko-fi.com/jakobit)
 oder über den **Sponsor**-Knopf auf GitHub. Danke!
+
+## Datenschutzerklärung
+
+Siehe [PRIVACY.md](PRIVACY.md#datenschutzerklärung--short-my-links).
 
 ## Lizenz
 

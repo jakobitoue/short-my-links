@@ -1,0 +1,9 @@
+<p><b>Short my Links!</b> adds two entries to the Android share menu and shortens links without opening an app.</p>
+<ol>
+<li>Share a link from any app (browser, YouTube, …).</li>
+<li>Choose <b>Share short</b>.</li>
+<li>The link is shortened and the share menu opens again – pick your messenger, mail, …</li>
+</ol>
+<p><b>Share short …</b> asks which service to use. If the shared text contains more than the link, only the link is replaced.</p>
+<p>Services (no account, no API key): is.gd (default), v.gd, TinyURL, da.gd. Open the app to see a short guide and to choose your default service.</p>
+<p>No ads, no tracking, no third-party libraries. To shorten a link, the original link is sent to the selected service. The only permission is Internet.</p>

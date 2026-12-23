@@ -1,0 +1,9 @@
+<p><b>Short my Links!</b> fügt dem Android-Teilen-Menü zwei Einträge hinzu und kürzt Links, ohne eine App zu öffnen.</p>
+<ol>
+<li>In einer beliebigen App (Browser, YouTube, …) einen Link teilen.</li>
+<li><b>Kurz teilen</b> wählen.</li>
+<li>Der Link wird gekürzt und das Teilen-Menü öffnet sich erneut – Messenger, Mail, … wählen.</li>
+</ol>
+<p><b>Kurz teilen …</b> fragt, welcher Dienst genommen wird. Steht neben dem Link noch Text, wird nur der Link ersetzt.</p>
+<p>Dienste (ohne Konto, ohne API-Key): is.gd (Standard), v.gd, TinyURL, da.gd. Beim Öffnen der App gibt es eine kurze Anleitung und die Wahl des Standard-Dienstes.</p>
+<p>Keine Werbung, kein Tracking, keine Fremdbibliotheken. Zum Kürzen geht der Original-Link an den gewählten Dienst. Einzige Berechtigung: Internet.</p>

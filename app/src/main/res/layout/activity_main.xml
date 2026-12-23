@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Erklärseite beim Öffnen über das App-Symbol -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/wurzel"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:layout_gravity="center_horizontal"
+            android:contentDescription="@null"
+            android:src="@mipmap/ic_launcher" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="@string/app_name"
+            android:textAppearance="@android:style/TextAppearance.DeviceDefault.Large"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="@string/info_untertitel" />
+
+        <TextView style="@style/Ueberschrift" android:text="@string/info_so_gehts" />
+        <TextView style="@style/Absatz" android:text="@string/info_schritt1" />
+        <TextView style="@style/Absatz" android:text="@string/info_schritt2" />
+        <TextView style="@style/Absatz" android:text="@string/info_schritt3" />
+        <TextView style="@style/Absatz" android:text="@string/info_auswahl" />
+        <TextView style="@style/Absatz" android:alpha="0.75" android:text="@string/info_chrome" />
+
+        <TextView style="@style/Ueberschrift" android:text="@string/info_standard" />
+        <RadioGroup
+            android:id="@+id/dienste"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" />
+
+        <TextView style="@style/Ueberschrift" android:text="@string/info_datenschutz_titel" />
+        <TextView style="@style/Absatz" android:text="@string/info_datenschutz" />
+
+        <Button
+            android:id="@+id/kaffee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/akzent"
+            android:text="@string/unterstuetzen"
+            android:textColor="@color/akzent_text" />
+
+        <Button
+            android:id="@+id/quellcode"
+            style="@android:style/Widget.DeviceDefault.Button.Borderless.Colored"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/info_quellcode" />
+
+        <TextView
+            android:id="@+id/version"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:alpha="0.6"
+            android:gravity="center"
+            android:textAppearance="@android:style/TextAppearance.DeviceDefault.Small" />
+    </LinearLayout>
+</ScrollView>

@@ -6,7 +6,16 @@
     <string name="kein_link">Kein Link gefunden</string>
     <string name="kuerzen_mit">Kürzen mit …</string>
     <string name="kuerzen_fehler">Kürzen fehlgeschlagen (%1$s) – teile den Original-Link</string>
-    <string name="standard_titel">Standard für „Kurz teilen“</string>
-    <string name="standard_gesetzt">Standard: %1$s</string>
     <string name="kein_browser">Kein Browser gefunden</string>
+    <string name="info_untertitel">Links direkt aus dem Teilen-Menü kürzen.</string>
+    <string name="info_so_gehts">So geht’s</string>
+    <string name="info_schritt1">1. In einer beliebigen App (Browser, YouTube, …) bei einem Link auf <b>Teilen</b> tippen.</string>
+    <string name="info_schritt2">2. Im Teilen-Menü <b>Kurz teilen</b> wählen.</string>
+    <string name="info_schritt3">3. Der Link wird gekürzt und das Teilen-Menü öffnet sich erneut – dort wählen, wohin der kurze Link soll.</string>
+    <string name="info_auswahl"><b>Kurz teilen …</b> fragt jedes Mal nach dem Dienst. Steht neben dem Link noch Text, wird nur der Link ersetzt.</string>
+    <string name="info_standard">Standard-Dienst</string>
+    <string name="info_datenschutz_titel">Datenschutz</string>
+    <string name="info_datenschutz">Keine Werbung, kein Tracking. Zum Kürzen geht der Original-Link an den gewählten Dienst; dort gilt dessen Datenschutzerklärung. Die App speichert nur deinen Standard-Dienst.</string>
+    <string name="info_quellcode">Quellcode auf GitHub</string>
+    <string name="info_chrome">Tipp: Chrome-basierte Browser (Chrome, Cromite, …) zeigen zuerst ein eigenes, kurzes Teilen-Menü – dort auf <b>Mehr</b> tippen.</string>
 </resources>

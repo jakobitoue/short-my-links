@@ -8,9 +8,20 @@
     <string name="kein_link">No link found</string>
     <string name="kuerzen_mit">Shorten with …</string>
     <string name="kuerzen_fehler">Shortening failed (%1$s) – sharing the original link</string>
-    <string name="standard_titel">Default for “Share short”</string>
-    <string name="standard_gesetzt">Default: %1$s</string>
     <string name="kein_browser">No browser found</string>
     <!-- Link für den Kaffee-Knopf (z. B. https://ko-fi.com/NAME) – leer = Knopf ausgeblendet -->
     <string name="unterstuetzen_url" translatable="false">https://ko-fi.com/jakobit</string>
+    <string name="github_url" translatable="false">https://github.com/jakobitoue/short-my-links</string>
+    <string name="info_untertitel">Shorten links right from the share menu.</string>
+    <string name="info_so_gehts">How it works</string>
+    <string name="info_schritt1">1. In any app (browser, YouTube, …) tap <b>Share</b> on a link.</string>
+    <string name="info_schritt2">2. Choose <b>Share short</b> in the share menu.</string>
+    <string name="info_schritt3">3. The link gets shortened and the share menu opens again – pick where the short link should go.</string>
+    <string name="info_auswahl"><b>Share short …</b> lets you pick the service each time. If the shared text contains more than the link, only the link is replaced.</string>
+    <string name="info_standard">Default service</string>
+    <string name="info_datenschutz_titel">Privacy</string>
+    <string name="info_datenschutz">No ads, no tracking. To shorten a link, the original link is sent to the selected service; its privacy policy applies. The app only stores your default service.</string>
+    <string name="info_quellcode">Source code on GitHub</string>
+    <string name="info_version" translatable="false">Version %1$s · GPL-3.0</string>
+    <string name="info_chrome">Tip: Chrome-based browsers (Chrome, Cromite, …) first show their own short share menu – tap <b>More</b> there.</string>
 </resources>

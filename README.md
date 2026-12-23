@@ -9,6 +9,7 @@ An Android app that shortens links right from the **share menu**, without openin
 3. The link is shortened, and the share menu opens again with the short link, ready for your messenger, mail, …
 
 **Share short …** first asks which service to use.
+Chrome-based browsers (Chrome, Cromite, …) first show their own short share menu – tap **More** there to get the Android share menu.
 If the shared text contains more than the link, only the link is replaced; the rest of the text stays.
 
 ## Services
@@ -22,7 +23,7 @@ No account and no API key needed:
 | [TinyURL](https://tinyurl.com) | `https://tinyurl.com/abc123` |
 | [da.gd](https://da.gd) | `https://da.gd/abc` |
 
-Tap the app icon to choose the default service.
+Open the app for a short guide and to choose the default service.
 
 ## Privacy
 
@@ -32,7 +33,10 @@ The only permission is **Internet**, which is needed to reach the service.
 
 ## Install
 
-Download the APK from [Releases](../../releases) and open it on your phone
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22eu.jakobit.shortmylinks%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fjakobitoue%2Fshort-my-links%22%2C%22author%22%3A%22jakobitoue%22%2C%22name%22%3A%22Short%20my%20Links%21%22%7D"><img src=".github/badge_obtainium.png" alt="Get it on Obtainium" height="48"></a>
+
+With [Obtainium](https://github.com/ImranR98/Obtainium) the app updates itself from the GitHub releases.
+Or download the APK from [Releases](../../releases) and open it on your phone
 (allow installing from this source when Android asks). Requires Android 8.0 or newer.
 
 ## Build
@@ -49,6 +53,10 @@ The APK ends up in `app/build/outputs/apk/debug/`. Gradle needs Java 17–23.
 
 If the app saves you some taps: ☕ [Buy me a coffee on Ko-fi](https://ko-fi.com/jakobit)
 or use the **Sponsor** button on GitHub. Thank you!
+
+## Privacy
+
+See [PRIVACY.md](PRIVACY.md).
 
 ## License
 

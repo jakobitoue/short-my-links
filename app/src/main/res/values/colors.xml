@@ -3,4 +3,6 @@
     <!-- App-Symbol hell: grüner Hintergrund, weißes Kettenglied -->
     <color name="icon_hintergrund">#1E6B52</color>
     <color name="icon_vordergrund">#FFFFFF</color>
+    <color name="akzent">#1E6B52</color>
+    <color name="akzent_text">#FFFFFF</color>
 </resources>
