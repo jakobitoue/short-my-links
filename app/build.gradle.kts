@@ -11,8 +11,8 @@ android {
         applicationId = "eu.jakobit.shortmylinks"
         minSdk = 26
         targetSdk = 36
-        versionCode = 3
-        versionName = "0.2.1"
+        versionCode = 4
+        versionName = "0.3.0"
     }
     // Kein verschlüsselter Google-Abhängigkeitsblock in der APK-Signatur (IzzyOnDroid/F-Droid).
     dependenciesInfo {

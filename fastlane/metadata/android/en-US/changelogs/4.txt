@@ -1,0 +1,2 @@
+- Two build flavors: "foss" (GitHub, IzzyOnDroid, F-Droid) and "play" (Google Play, without donation link)
+- No functional changes

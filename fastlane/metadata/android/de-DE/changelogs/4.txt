@@ -1,0 +1,2 @@
+- Zwei Build-Varianten: „foss“ (GitHub, IzzyOnDroid, F-Droid) und „play“ (Google Play, ohne Spendenlink)
+- Keine Änderungen an der Funktion
