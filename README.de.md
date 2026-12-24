@@ -33,6 +33,10 @@ Einzige Berechtigung ist **Internet**, um den Dienst zu erreichen.
 
 ## Installieren
 
+<!-- Uncomment once the app is listed there:
+<a href="https://f-droid.org/packages/eu.jakobit.shortmylinks/"><img src=".github/badge_fdroid.png" alt="Get it on F-Droid" height="48"></a>
+<a href="https://apt.izzysoft.de/fdroid/index/apk/eu.jakobit.shortmylinks"><img src=".github/badge_izzyondroid.png" alt="Get it on IzzyOnDroid" height="48"></a>
+-->
 <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22eu.jakobit.shortmylinks%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fjakobitoue%2Fshort-my-links%22%2C%22author%22%3A%22jakobitoue%22%2C%22name%22%3A%22Short%20my%20Links%21%22%7D"><img src=".github/badge_obtainium.png" alt="Über Obtainium installieren" height="48"></a>
 
 Mit [Obtainium](https://github.com/ImranR98/Obtainium) aktualisiert sich die App automatisch aus den GitHub-Releases.
