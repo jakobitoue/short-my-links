@@ -1,0 +1,1 @@
+- Release APK without the encrypted Google dependency info block
