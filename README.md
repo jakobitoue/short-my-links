@@ -44,10 +44,11 @@ Or download the APK from [Releases](../../releases) and open it on your phone
 Android Studio, or on the command line:
 
 ```sh
-./gradlew assembleDebug
+./gradlew assembleFossDebug
 ```
 
-The APK ends up in `app/build/outputs/apk/debug/`. Gradle needs Java 17–23.
+The APK ends up in `app/build/outputs/apk/foss/debug/`. Gradle needs Java 17–23.
+Two flavors: `foss` (GitHub/IzzyOnDroid, with Ko-fi button) and `play` (Google Play, no donation link) – otherwise identical.
 
 ## Support
 

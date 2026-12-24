@@ -40,7 +40,7 @@ class MainActivity : Activity() {
             (g.findViewById<RadioButton>(id)?.tag as? Dienst)?.let { Dienst.setzeStandard(this, it) }
         }
 
-        // „Spendier mir einen Kaffee“ nur, wenn ein Link hinterlegt ist (strings.xml: unterstuetzen_url)
+        // „Spendier mir einen Kaffee“ nur, wenn ein Link hinterlegt ist (unterstuetzen_url in src/<flavor>/res/values/vertrieb.xml)
         val kaffee = findViewById<Button>(R.id.kaffee)
         val kaffeeUrl = getString(R.string.unterstuetzen_url)
         if (kaffeeUrl.isBlank()) kaffee.visibility = View.GONE

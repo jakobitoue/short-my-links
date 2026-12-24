@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Variante foss (GitHub, IzzyOnDroid, Obtainium): Kaffee-Knopf mit Ko-fi-Link -->
+<resources>
+    <string name="unterstuetzen_url" translatable="false">https://ko-fi.com/jakobit</string>
+</resources>

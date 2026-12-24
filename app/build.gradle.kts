@@ -22,6 +22,13 @@ android {
     buildTypes {
         release { isMinifyEnabled = false }
     }
+    // foss = GitHub/IzzyOnDroid/Obtainium (mit Kaffee-Knopf), play = Google Play (ohne Spendenlink).
+    // Einziger Unterschied: res/values/vertrieb.xml im jeweiligen Flavor-Ordner.
+    flavorDimensions += "vertrieb"
+    productFlavors {
+        create("foss") { dimension = "vertrieb" }
+        create("play") { dimension = "vertrieb" }
+    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

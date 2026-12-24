@@ -9,8 +9,7 @@
     <string name="kuerzen_mit">Shorten with …</string>
     <string name="kuerzen_fehler">Shortening failed (%1$s) – sharing the original link</string>
     <string name="kein_browser">No browser found</string>
-    <!-- Link für den Kaffee-Knopf (z. B. https://ko-fi.com/NAME) – leer = Knopf ausgeblendet -->
-    <string name="unterstuetzen_url" translatable="false">https://ko-fi.com/jakobit</string>
+    <!-- Link für den Kaffee-Knopf: je Variante in src/foss|play/res/values/vertrieb.xml -->
     <string name="github_url" translatable="false">https://github.com/jakobitoue/short-my-links</string>
     <string name="info_untertitel">Shorten links right from the share menu.</string>
     <string name="info_so_gehts">How it works</string>
