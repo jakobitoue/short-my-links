@@ -2,7 +2,7 @@
 
 *[Deutsch](#datenschutzerklärung--short-my-links)*
 
-Last updated: 2026-12-23 · Provider: Jakob IT OÜ
+Last updated: 2026-12-25 · Provider: Jakob IT OÜ
 
 **Short my Links!** does not collect, store or sell personal data. There are no ads, no analytics, no tracking and no third-party libraries.
 
@@ -13,15 +13,15 @@ Last updated: 2026-12-23 · Provider: Jakob IT OÜ
 
 **Permissions:** Internet – needed to reach the shortening service.
 
-**Support link:** The "Buy me a coffee" button opens Ko-fi in your browser. Payments are handled by Ko-fi/PayPal under their privacy policies.
+**Support link (not in the Google Play version):** The "Buy me a coffee" button opens Ko-fi in your browser. Payments are handled by Ko-fi/PayPal under their privacy policies.
 
-**Contact:** [GitHub Issues](https://github.com/jakobitoue/short-my-links/issues)
+**Contact:** apps@jakob-it.eu or [GitHub Issues](https://github.com/jakobitoue/short-my-links/issues)
 
 ---
 
 # Datenschutzerklärung – Short my Links!
 
-Stand: 2026-12-23 · Anbieter: Jakob IT OÜ
+Stand: 2026-12-25 · Anbieter: Jakob IT OÜ
 
 **Short my Links!** erhebt, speichert und verkauft keine personenbezogenen Daten. Es gibt keine Werbung, keine Analyse, kein Tracking und keine Fremdbibliotheken.
 
@@ -31,6 +31,6 @@ Stand: 2026-12-23 · Anbieter: Jakob IT OÜ
 
 **Berechtigungen:** Internet – nötig, um den Kürzungsdienst zu erreichen.
 
-**Unterstützen-Link:** Der Knopf „Spendier mir einen Kaffee“ öffnet Ko-fi im Browser. Zahlungen wickeln Ko-fi/PayPal nach deren Datenschutzbestimmungen ab.
+**Unterstützen-Link (nicht in der Google-Play-Version):** Der Knopf „Spendier mir einen Kaffee“ öffnet Ko-fi im Browser. Zahlungen wickeln Ko-fi/PayPal nach deren Datenschutzbestimmungen ab.
 
-**Kontakt:** [GitHub Issues](https://github.com/jakobitoue/short-my-links/issues)
+**Kontakt:** apps@jakob-it.eu oder [GitHub Issues](https://github.com/jakobitoue/short-my-links/issues)
